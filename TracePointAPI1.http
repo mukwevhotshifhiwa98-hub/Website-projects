@@ -1,0 +1,6 @@
+@TracePointAPI1_HostAddress = http://localhost:5032
+
+GET {{TracePointAPI1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
